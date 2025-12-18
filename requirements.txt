@@ -1,0 +1,38 @@
+# Core
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+
+# Database
+supabase>=2.0.0
+redis>=4.5.0
+
+# Auth
+pyjwt>=2.8.0
+cryptography>=41.0.0
+python-multipart>=0.0.6
+
+# External APIs
+stripe>=7.0.0
+psycopg2-binary>=2.9.0
+asyncpg>=0.29.0
+anthropic>=0.40.0
+
+# Rate limiting
+slowapi>=0.1.9
+
+# Webhook verification
+svix>=1.15.0
+
+# Testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.1
+httpx>=0.25.0
+
+# Type checking
+mypy>=1.0.0
+
+# Linting
+ruff>=0.1.0
